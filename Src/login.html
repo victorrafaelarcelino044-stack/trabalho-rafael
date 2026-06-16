@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>HamsterHouse – Login</title>
+  <title>BikeHouse – Login</title>
   <link rel="stylesheet" href="Style/style.css" />
   <style>
     body {
@@ -63,8 +63,8 @@
 </head>
 <body>
   <div class="login-box">
-    <div class="paw">🐹</div>
-    <h1>HamsterHouse</h1>
+    <div class="paw">🚲</div>
+    <h1>BikeHouse</h1>
     <p>Faça login para continuar</p>
     <form id="loginForm" novalidate>
       <div class="form-group">
@@ -84,7 +84,7 @@
   </div>
 
   <script>
-    const USERS = { adm: '123', hamster: 'casa' };
+    const USERS = { adm: '123', ciclista: 'casa' };
 
     if (localStorage.getItem('loggedIn') === 'true') {
       window.location.href = 'index.html';

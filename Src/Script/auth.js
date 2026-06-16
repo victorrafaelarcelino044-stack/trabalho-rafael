@@ -34,7 +34,7 @@ function renderNavbar(activePage) {
 
   document.body.insertAdjacentHTML('afterbegin', `
     <header class="navbar">
-      <a href="${base}index.html" class="brand">🐹 HamsterHouse</a>
+      <a href="${base}index.html" class="brand">🚲 BikeHouse</a>
       <nav>${navLinks}</nav>
       <div class="navbar-right">
         <button class="btn-dark" id="darkToggle" title="Alternar tema">${isDark ? '☀️' : '🌙'}</button>
