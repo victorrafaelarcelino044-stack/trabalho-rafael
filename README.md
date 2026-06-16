@@ -1,8 +1,8 @@
-🐹 HamsterHouse - E-commerce Pet Prototype
+🚲 BikeHouse - E-commerce de Bicicletas
 
 ✨ Visão Geral (Overview)
 
-O HamsterHouse é um projeto protótipo de e-commerce completo, simulando uma loja virtual especializada em produtos para hamsters. Seu objetivo principal foi aplicar os conhecimentos de desenvolvimento web front-end em um cenário prático e multifuncional.
+O BikeHouse é um projeto protótipo de e-commerce completo, simulando uma loja virtual especializada em produtos para bicicletas. Seu objetivo principal foi aplicar os conhecimentos de desenvolvimento web front-end em um cenário prático e multifuncional.
 
 Este site não apenas exibe produtos; ele simula toda a jornada do usuário: desde o login até a visualização dos detalhes do produto, passando pela adição ao carrinho e pelo contato com o atendimento. O projeto foi construído com foco em experiência do usuário (UX) e responsividade, garantindo uma navegação impecável em qualquer dispositivo (desktop ou mobile).
 
@@ -27,15 +27,13 @@ CSS3: Utilizado para estilização avançada e layout visualmente atraente. Foi 
 
 JavaScript (JS): Adiciona a interatividade ao site. Ele foi usado para:
 Validar formulários na página de login e contato.
-Gerenciar os eventos do carrinho de compras (adiicionar/remover itens).
+Gerenciar os eventos do carrinho de compras (adicionar/remover itens).
 Manipular o DOM para carregar conteúdo dinamicamente (simulando a funcionalidade de um site real).
 
-💖 Desenvolvedores (Authorship)
-Este projeto foi o resultado de um esforço colaborativo e demonstra a sinergia entre os conhecimentos técnicos dos seguintes desenvolvedores:
+💖 Autor (Authorship)
+Este projeto foi desenvolvido por:
 
-Beatriz
-Cayo
-Marcella
+Victor Rafael
 
 Baixe ou clone o repositório para sua máquina local.
 Abra o arquivo index.html em seu navegador preferido.

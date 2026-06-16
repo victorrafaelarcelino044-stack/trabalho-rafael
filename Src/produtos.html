@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>HamsterHouse – Produtos</title>
+  <title>BikeHouse – Produtos</title>
   <link rel="stylesheet" href="Style/style.css"/>
   <style>
     .filter-bar {
@@ -30,8 +30,8 @@
 <script>checkAuth(); renderNavbar('produtos.html');</script>
 
 <div class="page-header">
-  <h1>🏡 Nossas Gaiolas</h1>
-  <p>Encontre o lar perfeito para seu hamster</p>
+  <h1>🚲 Nossas Bicicletas</h1>
+  <p>Encontre a bicicleta perfeita para sua rotina</p>
 </div>
 
 <div class="section">
@@ -44,30 +44,30 @@
   </div>
 
   <div class="grid-3" id="productGrid"></div>
-  <div class="no-results" id="noResults" style="display:none">Nenhum produto encontrado 🐹</div>
+  <div class="no-results" id="noResults" style="display:none">Nenhum produto encontrado 🚲</div>
 </div>
 
 <footer>
   <div class="footer-grid">
-    <div class="footer-col"><h4>🐹 HamsterHouse</h4><p>Especialistas em gaiolas para hamsters.</p></div>
+    <div class="footer-col"><h4>🚲 BikeHouse</h4><p>Especialistas em bicicletas e acessórios.</p></div>
     <div class="footer-col"><h4>Links</h4><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></div>
-    <div class="footer-col"><h4>Contato</h4><p>📧 contato@hamsterhouse.com.br<br>📞 (11) 91234-5678</p></div>
+    <div class="footer-col"><h4>Contato</h4><p>📧 contato@bikehouse.com.br<br>📞 (11) 91234-5678</p></div>
   </div>
-  <div class="footer-bottom">© 2025 HamsterHouse. Todos os direitos reservados.</div>
+  <div class="footer-bottom">© 2025 BikeHouse. Todos os direitos reservados.</div>
 </footer>
 
 <script>
 const products = [
-  { name: 'Gaiola Confort Plus', price: 129.90, cat: 'basico', emoji: '🏡', badge: 'Mais vendido', desc: 'Espaçosa, 2 andares, roda de exercício inclusa.' },
-  { name: 'Gaiola Nature', price: 179.90, cat: 'premium', emoji: '🌿', badge: 'Novo', desc: 'Estilo rústico com madeira e grade metálica.' },
-  { name: 'Mini Gaiola Fun', price: 79.90, cat: 'basico', emoji: '🎡', badge: 'Oferta', desc: 'Compacta e colorida, ideal para espaços menores.' },
-  { name: 'Gaiola Tower Pro', price: 239.90, cat: 'premium', emoji: '🗼', badge: 'Premium', desc: 'Torre modular com 3 andares e múltiplos acessórios.' },
-  { name: 'Gaiola Crystal', price: 199.90, cat: 'premium', emoji: '💎', badge: 'Premium', desc: 'Estrutura acrílica transparente, visual incrível.' },
-  { name: 'Roda Silenciosa', price: 34.90, cat: 'acessorios', emoji: '⚙️', badge: 'Acessório', desc: 'Roda de exercício ultra-silenciosa, 28cm.' },
-  { name: 'Bebedouro Automático', price: 24.90, cat: 'acessorios', emoji: '💧', badge: 'Acessório', desc: 'Sistema antigotejamento com válvula de aço.' },
-  { name: 'Gaiola Starter', price: 59.90, cat: 'basico', emoji: '🏠', badge: 'Econômico', desc: 'Perfeita para quem está começando. Simples e funcional.' },
-  { name: 'Ponte de Madeira', price: 19.90, cat: 'acessorios', emoji: '🪵', badge: 'Acessório', desc: 'Enriquecimento ambiental natural para o habitat.' },
-];
+  { name: 'Bike Urbana Confort', price: 1299.90, cat: 'basico', emoji: '🚲', badge: 'Mais vendido', desc: 'Leve, confortável e perfeita para deslocamentos diários.' },
+  { name: 'Mountain Bike Trail Pro', price: 2499.90, cat: 'premium', emoji: '🚵', badge: 'Novo', desc: 'Suspensão dianteira, pneus largos e quadro resistente para trilhas.' },
+  { name: 'Bike Dobrável City', price: 1599.90, cat: 'basico', emoji: '🚲', badge: 'Oferta', desc: 'Compacta e prática para apartamentos, metrô e escritório.' },
+  { name: 'Speed Carbon Race', price: 4999.90, cat: 'premium', emoji: '🏁', badge: 'Premium', desc: 'Modelo de estrada rápido, leve e com ótima aerodinâmica.' },
+  { name: 'E-bike Smart', price: 6299.90, cat: 'premium', emoji: '⚡', badge: 'Premium', desc: 'Assistência elétrica para pedalar mais longe com menos esforço.' },
+  { name: 'Capacete Aero', price: 189.90, cat: 'acessorios', emoji: '🪖', badge: 'Acessório', desc: 'Proteção confortável com ventilação e ajuste preciso.' },
+  { name: 'Kit Luz LED', price: 89.90, cat: 'acessorios', emoji: '💡', badge: 'Acessório', desc: 'Farol e lanterna recarregáveis para pedalar com segurança.' },
+  { name: 'Bike Infantil Start', price: 799.90, cat: 'basico', emoji: '🚴', badge: 'Econômico', desc: 'Segura e divertida para crianças começarem a pedalar.' },
+  { name: 'Trava Reforçada', price: 119.90, cat: 'acessorios', emoji: '🔒', badge: 'Acessório', desc: 'Cabo de aço resistente para proteger sua bicicleta.' },
+]
 
 const bgs = [
   'linear-gradient(135deg,#fde8d0,#fbc97a)',
